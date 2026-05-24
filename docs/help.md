@@ -1,4 +1,4 @@
-taf-rsem 1.3.3-r1
+taf-rsem 1.3.3-r2
 
 RSEM estimates gene and isoform expression from RNA-seq data. This app packages
 upstream RSEM v1.3.3, although the upstream --version banner still reports
@@ -85,6 +85,12 @@ Outputs:
 Platform:
   Native platforms are linux/amd64 and linux/arm64. The app is built from source
   and does not embed Docker/Podman --platform emulation options.
+
+License:
+  TAFFISH app packaging: Apache-2.0.
+  Upstream software: GPL-3.0-only with bundled third-party components.
+  Bundled components, data, models, and external resources keep their
+  own license terms.
 
 Boundaries:
   pRSEM is not enabled in this core app. Upstream pRSEM depends on an old

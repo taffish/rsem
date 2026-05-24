@@ -16,9 +16,9 @@ Package metadata:
 ```text
 name: rsem
 command: taf-rsem
-version: 1.3.3-r1
+version: 1.3.3-r2
 kind: tool
-image: ghcr.io/taffish/rsem:1.3.3-r1
+image: ghcr.io/taffish/rsem:1.3.3-r2
 upstream release: v1.3.3
 upstream runtime version: Current version: RSEM v1.3.1
 native platforms: linux/amd64, linux/arm64
@@ -36,7 +36,7 @@ taf install rsem
 Install the exact release:
 
 ```sh
-taf install rsem 1.3.3-r1
+taf install rsem 1.3.3-r2
 ```
 
 For local testing before the app is published to the public index:
@@ -153,8 +153,8 @@ architectures. No Docker/Podman platform emulation is embedded in the wrapper.
 
 ## Licensing
 
-RSEM is distributed under GPLv3. The upstream `COPYING` file is used as this
-app's `LICENSE` file and is included in the image at `/opt/rsem/doc/COPYING`.
+RSEM is distributed under GPLv3. The TAFFISH app repository `LICENSE` is Apache-2.0. The upstream
+`COPYING` file remains included in the image at `/opt/rsem/doc/COPYING`.
 The runtime also includes Debian-packaged third-party tools and R packages with
 their own license terms, including Bowtie, Bowtie2, HISAT2, STAR, samtools, R,
 and EBSeq.
@@ -175,6 +175,10 @@ Smoke tests are self-contained and run without network access. They check:
 
 The smoke tests verify container integrity and representative basic behavior;
 they do not replace full RNA-seq scientific validation on real data.
+
+## License Boundary
+
+The TAFFISH app packaging files are licensed under Apache-2.0. The packaged upstream RSEM software is covered by: GPL-3.0-only with bundled third-party components. Bundled third-party components, datasets, models, and external resources keep their own license terms.
 
 ## Upstream
 
