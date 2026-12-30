@@ -8,6 +8,17 @@ RSEM estimates gene and transcript isoform expression levels from RNA-seq data.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**RSEM 1.3.3** retains an upstream version banner of `1.3.1`. Select `rsem-calculate-expression` after the launcher for expression estimates or name another utility.
+
+- **References and conversion** include `rsem-prepare-reference`, `rsem-gff3-to-gtf`, `convert-sam-for-rsem`, `extract-transcript-to-gene-map-from-trinity` and `rsem-refseq-extract-primary-assembly`.
+- **Read simulation and matrices** include `rsem-simulate-reads` and `rsem-generate-data-matrix`.
+- **Plots and statistics** include `rsem-plot-model`, `rsem-gen-transcript-plots`, `rsem-plot-transcript-wiggles`, `rsem-run-ebseq`, `rsem-generate-ngvector` and `rsem-control-fdr`.
+- **Alignment tools** include `bowtie`, `bowtie2`, `hisat2`, `STAR` and `samtools`. RSEM also uses its own modified SAMtools 1.3.
+
+The pRSEM options visible in upstream help require additional software and are disabled here.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
