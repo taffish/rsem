@@ -2,9 +2,14 @@
 
 RSEM estimates gene and transcript isoform expression levels from RNA-seq data.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+RSEM is developed by the [RSEM project](https://deweylab.github.io/RSEM/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `rsem` · `1.3.3-r2` · [Upstream](https://deweylab.github.io/RSEM/) · [TAFFISH Hub](https://taffish.github.io/en/apps/rsem/1.3.3-r2/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `rsem` · `1.3.3-r2`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/rsem/1.3.3-r2/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/rsem) and [GHCR](https://github.com/taffish/rsem/pkgs/container/rsem).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
